@@ -61,7 +61,7 @@ This should have generated a new subfolder named `_output` where the results are
 
 ## Documentation
 
-For an outline of the calculation method, see [doc/method.pdf](doc/method.pdf).
+For an outline of the calculation method, see [docs/method.pdf](docs/method.pdf).
 
 ## Support
 [damian.sanroman@kaust.edu.sa](mailto:damian.sanroman@kaust.edu.sa)
